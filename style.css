@@ -1,0 +1,359 @@
+/* FONT FAMILY */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* === GLOBAL STYLES === */
+:root {
+    --dark-bg: #111;
+    --main-text: #fff;
+    --accent-color: #00ff80; /* Hijau Neon */
+    --sub-text: #ccc;
+    --light-bg: #1a1a1a;
+    --section-padding: 80px 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--main-text);
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    padding: var(--section-padding);
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px 7.5%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(17, 17, 17, 0.95);
+    z-index: 1000;
+}
+
+.nav-links a {
+    color: var(--sub-text);
+    text-decoration: none;
+    margin-right: 30px;
+    font-weight: 400;
+    transition: color 0.3s;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* --- HOME/HALO SECTION --- */
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+    background: var(--dark-bg);
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.text-container {
+    width: 50%;
+    padding: 80px 50px;
+    background: linear-gradient(135deg, rgba(0, 255, 128, 0.1) 0%, rgba(0, 0, 0, 0) 50%);
+}
+
+.home-content h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.home-content h1 b {
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+.home-content .class {
+    color: #ff00ff; /* Warna pink untuk kelas */
+    font-weight: 700;
+}
+
+.social-icons {
+    margin: 30px 0;
+}
+
+.social-icons a {
+    text-decoration: none;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.social-icons i {
+    font-size: 2rem;
+    transition: color 0.3s, transform 0.3s;
+    cursor: pointer;
+}
+
+.social-icons .fa-instagram { color: #E4405F; }
+.social-icons .fa-tiktok { color: #69C9D0; }
+.social-icons .fa-youtube { color: #FF0000; }
+
+.social-icons i:hover {
+    transform: scale(1.1);
+}
+
+.get-started {
+    padding: 10px 25px;
+    background-color: transparent;
+    color: var(--main-text);
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 600;
+}
+
+.get-started:hover {
+    background-color: var(--accent-color);
+    color: var(--dark-bg);
+}
+
+.image-container {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile-pic-home {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: top center;
+}
+
+/* --- ABOUT ME SECTION --- */
+#about {
+    background-color: var(--light-bg);
+}
+
+.about-text b {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-text {
+    width: 65%;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.about-image-container {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-pic-about {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent-color);
+    box-shadow: 0 0 20px rgba(0, 255, 128, 0.5);
+}
+
+.next-btn {
+    float: right;
+    padding: 10px 25px;
+    background-color: var(--accent-color);
+    color: var(--dark-bg);
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+/* --- BIODATA SECTION --- */
+#biodata {
+    background-color: var(--dark-bg);
+}
+
+.biodata-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px 10px;
+    font-size: 1.1rem;
+    width: 60%;
+    margin-top: 40px;
+}
+
+.biodata-grid div:nth-child(odd) {
+    font-weight: 600;
+    color: var(--sub-text);
+    text-align: right;
+}
+
+.biodata-grid div:nth-child(even) {
+    color: var(--main-text);
+    font-weight: 400;
+}
+
+.biodata-grid .email {
+    color: var(--accent-color);
+}
+
+/* --- SKILL SECTION --- */
+#skill {
+    background-color: var(--light-bg);
+}
+
+/* CSS untuk Soft Skill */
+.soft-skill-list {
+    list-style: none;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    color: var(--sub-text);
+}
+
+.soft-skill-list li {
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.soft-skill-list li::before {
+    content: "→"; /* Tanda panah */
+    color: var(--accent-color);
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    font-weight: 700;
+}
+
+.skill-images {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.skill-images img {
+    width: 30%;
+    height: auto;
+    object-fit: cover;
+    border: 2px solid var(--accent-color);
+}
+
+/* CSS untuk Kemampuan Teknis */
+.kemampuan-list {
+    list-style: none;
+    font-size: 1.1rem;
+}
+
+.kemampuan-list li b {
+    font-weight: 600;
+    color: var(--accent-color);
+}
+
+.kemampuan-list li {
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.kemampuan-list li::before {
+    content: "→"; /* Tanda panah */
+    color: var(--accent-color);
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    font-weight: 700;
+}
+
+/* --- CERTIFICATE SECTION --- */
+#certificate {
+    background-color: var(--dark-bg);
+}
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    justify-items: center;
+}
+
+.certificate-item {
+    background-color: var(--light-bg);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 255, 128, 0.1);
+    transition: transform 0.3s;
+}
+
+.certificate-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 255, 128, 0.3);
+}
+
+.certificate-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+.home-btn {
+    float: right;
+    padding: 10px 25px;
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 30px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.home-btn:hover {
+    background-color: var(--accent-color);
+    color: var(--dark-bg);
+}
